@@ -26,27 +26,27 @@ public class Main {
 //        System.out.println(list1.stream().toList());
 
 //        EXERCISE 2
-//        ArrayList<Integer> randomNums = randomNums(10);
-//        System.out.println(randomNums.stream().toList());
-//        System.out.println(randomNumsPlus(randomNums));
-//        randomNumsSelection(randomNums, true);
-//        randomNumsSelection(randomNums, false);
+        ArrayList<Integer> randomNums = randomNums(10);
+        System.out.println(randomNums.stream().toList());
+        System.out.println(randomNumsPlus(randomNums));
+        randomNumsSelection(randomNums, true);
+        randomNumsSelection(randomNums, false);
 
 //        EXERCISE 3
-        HashMap<String, String> contacts = new HashMap<>();
-        Ex3 contact1 = new Ex3("marco", "3459428237");
-        Ex3 contact2 = new Ex3("luca", "343453454");
-        Ex3 contact3 = new Ex3("paola", "3459645656");
-        Ex3 contact4 = new Ex3("francesca", "3451233455");
-
-        addContact(contacts, contact1);
-        addContact(contacts, contact2);
-        addContact(contacts, contact3);
-        addContact(contacts, contact4);
-        removeContactByName(contacts, "Luca");
-        searchByTelNum(contacts, "3459645656");
-        searchByName(contacts, "Paola");
-        printContacts(contacts);
+//        HashMap<String, String> contacts = new HashMap<>();
+//        Ex3 contact1 = new Ex3("marco", "3459428237");
+//        Ex3 contact2 = new Ex3("luca", "343453454");
+//        Ex3 contact3 = new Ex3("paola", "3459645656");
+//        Ex3 contact4 = new Ex3("francesca", "3451233455");
+//
+//        addContact(contacts, contact1);
+//        addContact(contacts, contact2);
+//        addContact(contacts, contact3);
+//        addContact(contacts, contact4);
+//        removeContactByName(contacts, "Luca");
+//        searchByTelNum(contacts, "3459645656");
+//        searchByName(contacts, "Paola");
+//        printContacts(contacts);
 
     }
 
@@ -57,6 +57,7 @@ public class Main {
         for (int i = 0; i < numberOfRandoms; i++) {
             randomNums.add(random.nextInt(0, 100));
         }
+        Collections.sort(randomNums);
         return randomNums;
     }
 
@@ -89,7 +90,7 @@ public class Main {
         }
     }
 
-    //    EXERCISE 3
+    //    EXERCISE 3 // I METODI DOVEVANO ESSERE FATTI DENTRO LA CLASSE!!!
     public static void addContact(HashMap<String, String> contacts, Ex3 newContact) {
         contacts.put(newContact.getName(), newContact.getTelNum());
         System.out.println(contacts);
